@@ -4,8 +4,7 @@ import android.os.Bundle
 import android.widget.TextView
 import android.app.Activity
 
-class MainActivity : Activity() 
-tv.textSize = 24f {
+class MainActivity : Activity() tv.textSize = 24f {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val tv = TextView(this)
