@@ -1,14 +1,15 @@
 package com.example.opentale
 
+import android.app.Activity
 import android.os.Bundle
 import android.widget.TextView
-import android.app.Activity
 
-class MainActivity : Activity() tv.textSize {
+class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val tv = TextView(this)
         tv.text = "OpenTale v2"
+        tv.textSize = 24f
         setContentView(tv)
     }
 }
